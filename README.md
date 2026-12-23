@@ -3,7 +3,9 @@
 تطبيق محاسبة وإدارة متكاملة للمشاريع الصغيرة والمصاريف الشخصية والمديونيات، مبني بـ **Flutter** بواجهة عربية كاملة (`RTL`) وخط `Cairo`، يعمل **أوفلاين بالكامل** مع حفظ محلي للبيانات ونسخ احتياطي `JSON`.
 
 ## تحميل التطبيق (Android APK)
-حمل أحدث نسخة جاهزة للتثبيت مباشرة من صفحة [Releases](https://github.com/midoelking2008-max/hesabi-app/releases/latest) (`hesabi-android.apk`).
+اضغط مباشرة لتحميل التطبيق وتثبيته على أندرويد (58 MB):
+- **[تحميل hesabi-android.apk مباشرة](https://raw.githubusercontent.com/midoelking2008-max/hesabi-app/apk-download/hesabi-android.apk)**
+- [صفحة التحميل على GitHub](https://github.com/midoelking2008-max/hesabi-app/blob/apk-download/hesabi-android.apk)
 
 ## المميزات الرئيسية
 - **لوحة التحكم والتقارير:** السيولة بالخزينة، صافي الربح، المبيعات، تنبيهات النواقص والمديونيات المتأخرة، ورسوم بيانية لأداء آخر 6 شهور وتوزيع المصروفات.
